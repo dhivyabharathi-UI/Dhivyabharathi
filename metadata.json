@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MRK ceramic products - Premium Ceramics & Pottery",
+  "description": "A high-end marketplace for ceramic enthusiasts, architects, and designers featuring AI-powered design tools, room visualizers, and a robust seller ecosystem.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
